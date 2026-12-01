@@ -47,7 +47,7 @@ lbo-model/
 **Sources & Uses**
 
 ```
-Uses:    Entry EV  +  Transaction Fees  +  Financing Fees
+Uses:    Entry EV  +  Transaction Fees  +  Financing Fee
 Sources: Senior TL  +  Mezz Note  +  Equity Check
 ```
 
